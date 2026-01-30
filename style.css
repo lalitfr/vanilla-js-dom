@@ -1,0 +1,115 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+/* Dashboard */
+.dashboard {
+  width: 100%;
+  max-width: 1000px;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  color: white;
+  margin-bottom: 25px;
+}
+
+/* Top layout */
+.top-section {
+  display: flex;
+  gap: 20px;
+}
+
+/* Cards */
+.card {
+  background: white;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* Form & events sizing */
+.form {
+  width: 35%;
+}
+
+.events {
+  width: 65%;
+}
+
+/* Inputs */
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Buttons */
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.actions button {
+  flex: 1;
+}
+
+/* Event cards */
+.event-card {
+  background: #f5f7ff;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+/* Delete icon */
+.delete {
+  position: absolute;
+  top: 6px;
+  right: 10px;
+  cursor: pointer;
+  color: crimson;
+}
+
+/* Highlight */
+.highlight {
+  border: 2px solid #43cea2;
+}
+
+/* DOM demo */
+.dom-demo {
+  margin-top: 20px;
+}
+
+.demo-box {
+  background: #f0f0f0;
+  padding: 12px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
